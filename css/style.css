@@ -24,6 +24,7 @@ body,
 #map {
     width: 70%;
     height: 100vh;
+    position: relative;
 }
 
 #sidebar {
