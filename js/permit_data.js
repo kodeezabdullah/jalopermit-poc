@@ -6,12 +6,17 @@ window.permitData = {
     permitNumber: 26041398,
     carrier: 'American Heavy Haul Inc',
     expires: '05/27/2026',
-    origin: { name: 'I-70 CO Line', lat: 38.9, lng: -102.05 },
-    destination: { name: 'US-36 MO Line', lat: 39.98, lng: -95.08 },
+    origin: { name: 'I-70 CO Line', lat: 39.04, lng: -102.04 },
+    destination: { name: 'US-36 MO Line', lat: 39.9801, lng: -95.0856 },
     waypoints: [
-        { name: 'US-77 junction', lat: 38.35, lng: -96.98 },
-        { name: 'Manhattan KS', lat: 39.18, lng: -96.57 },
-        { name: 'US-75 junction', lat: 39.84, lng: -95.73 }
+        { name: 'I-70 Exit 295 / US-77 junction', lat: 38.934, lng: -97.611 },
+        { name: 'US-24 Tuttle Creek Blvd / Manhattan', lat: 39.183, lng: -96.571 },
+        { name: 'KS-113 North Seth Child Rd', lat: 39.195, lng: -96.558 },
+        { name: 'KS-18 Fort Riley Blvd', lat: 39.118, lng: -96.814 },
+        { name: 'KS-177 junction', lat: 39.114, lng: -96.816 },
+        { name: 'US-24 East Poyntz Ave', lat: 39.189, lng: -96.574 },
+        { name: 'US-75 junction', lat: 39.464, lng: -95.737 },
+        { name: 'US-36 Seneca junction', lat: 39.837, lng: -96.068 }
     ],
     vehicle: {
         length: '115ft',
