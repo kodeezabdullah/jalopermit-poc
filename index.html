@@ -6,19 +6,15 @@
     <title>JaloPermit POC</title>
 
     <!-- MapLibre GL JS via CDN -->
-    <link href="https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.css" rel="stylesheet">
-    <script src="https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.js"></script>
+    <link href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" rel="stylesheet">
+    <script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
 
     <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
     <div id="app">
-        <aside id="sidebar">
-            <h1>JaloPermit</h1>
-            <p class="subtitle">Permit explorer (POC)</p>
-            <div id="permit-list"></div>
-        </aside>
         <main id="map"></main>
+        <aside id="sidebar"></aside>
     </div>
 
     <!-- App scripts (order matters: data, then map, then sidebar) -->
