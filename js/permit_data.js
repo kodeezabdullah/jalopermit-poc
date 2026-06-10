@@ -6,8 +6,8 @@ window.permitData = {
     permitNumber: 26041398,
     carrier: 'American Heavy Haul Inc',
     expires: '05/27/2026',
-    origin: { name: 'I-70 CO Line', lat: 39.32794986426429, lng: -101.73475202676934 },
-    destination: { name: 'US-36 MO Line', lat: 39.9801, lng: -95.0856 },
+    origin: { name: 'I-70 CO Line', lat: 39.328114, lng: -101.734984 },
+    destination: { name: 'US-36 MO Line', lat: 39.748174, lng: -94.855216 },
     waypoints: [
         { name: 'I-70 Exit 295 / US-77 junction', lat: 38.934, lng: -97.611 },
         { name: 'US-24 Manhattan', lat: 39.183, lng: -96.571 },
