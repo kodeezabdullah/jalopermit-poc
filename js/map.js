@@ -19,6 +19,8 @@
 // "total miles" keeps working.
 //
 // Exposes window.jaloMap (the map instance) for sidebar.js to use.
+//
+// Route source: ORS driving-hgv profile (see fetchRoute below).
 
 (function () {
     'use strict';
